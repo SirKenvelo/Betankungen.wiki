@@ -1,8 +1,8 @@
 # CLI Quick Reference
-**Stand:** 2026-04-18
+**Updated:** 2026-04-18
 
-Diese Seite ist eine kurze oeffentliche Orientierung, keine vollstaendige CLI-Spezifikation.
-Die belastbare Core-Wahrheit ist `make build` plus `./bin/Betankungen --help`.
+This page is a short public orientation, not a full CLI specification.
+The reliable core source of truth is `make build` plus `./bin/Betankungen --help`.
 
 ## Core Entry
 
@@ -29,7 +29,7 @@ make build
 
 ## Optional Companion Module
 
-Das Companion-Binary ist getrennt vom Core und gehoert nicht zu `make build`.
+The companion binary is separate from the core and is not part of `make build`.
 
 ```bash
 ./bin/betankungen-maintenance --help
@@ -40,7 +40,7 @@ Das Companion-Binary ist getrennt vom Core und gehoert nicht zu `make build`.
 
 ## Contract / Behavior Docs
 
-- [User manual (German)](https://github.com/SirKenvelo/Betankungen/blob/main/docs/BENUTZERHANDBUCH.md)
+- [User manual](https://github.com/SirKenvelo/Betankungen/blob/main/docs/BENUTZERHANDBUCH.md)
 - [Export contract](https://github.com/SirKenvelo/Betankungen/blob/main/docs/EXPORT_CONTRACT.md)
 - [Modules architecture](https://github.com/SirKenvelo/Betankungen/blob/main/docs/MODULES_ARCHITECTURE.md)
 - [Domain policy tests](https://github.com/SirKenvelo/Betankungen/blob/main/tests/domain_policy/README.md)
