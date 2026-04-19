@@ -7,14 +7,12 @@ does not replace technical documentation.
 But it does something equally important: it keeps a bit of heart inside the
 project.
 
----
-
 ## Editorial Role
 
 Cookie is part of the project's day-to-day reality.
 
 While the code focuses on structure, correctness and long-term maintainability,
-this note quietly reminds us that not everything is about schemas, flags and
+this note gently reminds us that not everything is about schemas, flags and
 CLI arguments.
 
 Sometimes it's about:
@@ -23,10 +21,8 @@ Sometimes it's about:
 - a ball that absolutely must be chased
 - or a tiny dog that thinks she can take on the entire world
 
-This page exists to preserve that perspective - lightweight, calm, and
+This page exists to preserve that perspective - lightweight, warm, and
 intentionally separate from the technical core.
-
----
 
 ## Editorial Guardrails
 
@@ -39,8 +35,6 @@ Think of this as:
 
 > a soft layer around a very structured system.
 
----
-
 ## Optional Image Policy
 
 - Images are optional, not required.
@@ -51,11 +45,7 @@ Think of this as:
 
 ![Cookie Note](assets/cookie-note.jpg)
 
----
-
 *Approved by CFO Cookie (Ball Division)*
-
----
 
 ## Editorial References
 
